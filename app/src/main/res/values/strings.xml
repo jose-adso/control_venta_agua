@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Botellón Counter</string>
+    <string name="action_reset">Reiniciar conteo</string>
+    <string name="action_export">Exportar datos</string>
+    <string name="label_sold">Vendidos</string>
+    <string name="label_paid">Pagados</string>
+    <string name="label_pending">Pendientes</string>
+</resources>
